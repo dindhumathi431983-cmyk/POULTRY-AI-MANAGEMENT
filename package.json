@@ -1,0 +1,10 @@
+{
+  "name": "poultry-ai-management",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix coopflow-ui run dev -- --host 127.0.0.1",
+    "build": "npm --prefix coopflow-ui run build",
+    "preview": "npm --prefix coopflow-ui run preview",
+    "lint": "npm --prefix coopflow-ui run lint"
+  }
+}
